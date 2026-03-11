@@ -1,10 +1,118 @@
 <!DOCTYPE html>
-<html>
+<html lang="es">
 <head>
-    <title>G-DXZ ART</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>godxz.art</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background: white;
+            color: #111;
+            text-align: center;
+        }
+
+        header {
+            padding: 60px;
+        }
+
+        h1 {
+            font-size: 50px;
+            letter-spacing: 2px;
+            margin-bottom: 10px;
+        }
+
+        .descripcion {
+            max-width: 600px;
+            margin: auto;
+            font-size: 18px;
+            line-height: 1.6;
+        }
+
+        .galeria {
+            display: grid;
+            /* Esto hace que las fotos se acomoden solas según el tamaño del celular */
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            padding: 40px;
+        }
+
+        .galeria img {
+            width: 100%;
+            height: auto;
+            border-radius: 8px;
+            transition: 0.3s;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+
+        .galeria img:hover {
+            transform: scale(1.05);
+        }
+
+        .contacto {
+            padding: 60px;
+            background: #f9f9f9;
+        }
+
+        button {
+            padding: 15px 30px;
+            font-size: 18px;
+            border: none;
+            background: black;
+            color: white;
+            cursor: pointer;
+            border-radius: 5px;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background: #333;
+        }
+
+        .numero {
+            margin-top: 20px;
+            font-size: 22px;
+            display: none;
+            font-weight: bold;
+            color: #007bff;
+        }
+    </style>
 </head>
 <body>
-    <h1>Bienvenido a G-DXZ ART</h1>
-    <p>Soy Camilo y aquí verás mis dibujos.</p>
+
+<header>
+    <h1>godxz.art</h1>
+    <p class="descripcion">
+        Soy Camilo, un dibujante colombiano de 14 años.
+        Me gusta dibujar animales, personajes y escenas detalladas.
+        El dibujo es una de las formas en las que expreso mis ideas y mi imaginación.
+    </p>
+</header>
+
+<section class="galeria">
+    <img src="dibujo1.jpg" alt="Dibujo 1">
+    <img src="dibujo2.jpg" alt="Dibujo 2">
+    <img src="dibujo3.jpg" alt="Dibujo 3">
+    <img src="dibujo4.jpg" alt="Dibujo 4">
+    <img src="dibujo5.jpg" alt="Dibujo 5">
+</section>
+
+<section class="contacto">
+    <h2>Contacto</h2>
+    <p>¿Te interesa mi trabajo? ¡Hablemos!</p>
+    <button id="btnContacto" onclick="mostrarNumero()">Contactar</button>
+    <div class="numero" id="numero">
+        📞 3209506711
+    </div>
+</section>
+
+<script>
+    function mostrarNumero() {
+        document.getElementById("numero").style.display = "block";
+        document.getElementById("btnContacto").style.display = "none";
+    }
+</script>
+
 </body>
 </html>
